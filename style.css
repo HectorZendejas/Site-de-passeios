@@ -1,0 +1,339 @@
+body {
+    background-color: #f0efef;
+    margin: 0 0 0 0;
+    width: auto;
+    height: auto;
+    padding: 0 0 0 0;
+    min-height: 100vh;
+    flex-direction: column;
+}
+main {
+    display: block;
+    padding: 0%;
+    height: auto;
+    width: auto;
+}
+li {
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+a {
+    text-decoration: none;
+    color: #f0efef;
+}
+.linha {
+    margin: 0 0 0 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+hr{
+    border-color:#aaa;
+    width: 50%;  
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.logo {
+    margin: 0 0 0 0;
+    align-content: center;
+    font-family: "Trebuchet MS", Tahoma, sans-serif;
+    font-size: 30px;
+    color: #f0efef;
+    font-weight: 600;
+    position: relative;
+    left: -20%;
+}
+.nav {
+    background-color: #5b9fbc;
+    justify-content: center;
+    display: flex;
+    grid-row-gap: 4rem ;
+    grid-column-gap: 4rem;
+    margin: 0 0 0 0;
+    list-style-type: none;
+    padding: 4.5vh;
+    position: relative;
+    left: -6.9rem;
+}
+.navbar {
+    background-color: #5b9fbc;
+    justify-content: center;
+    display: flex;
+    margin: 0 0 0 0;
+    list-style-type: none;
+    padding: 4.5vh;
+}
+.title {
+    font-size: large;
+    align-items: center;
+    justify-content: center;
+    margin: none;
+    font-family: "Trebuchet MS", Tahoma, sans-serif;
+    display: inline-block;
+    padding: 5rem;
+    grid-area: auto;
+    width: 100%;
+    height: 100%;
+}
+h1 {
+    margin: 0 0 0 0;
+    color: #202020b3;
+    font-family: "Trebuchet MS", Tahoma, sans-serif;
+    text-align: center;
+}
+.hrr {
+    width: 100%;
+    text-align: center;
+}
+.welcome {
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 30px;
+    word-spacing: 5px;
+    text-align: center;
+    padding: 5vh;
+    color: #202020b3;
+    margin: 0 0 0 0;
+}
+.products {
+    display: inline-block;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+footer {
+    background-color: #141d2a;
+    padding: 2rem;
+    display: flex;
+    grid-row-gap: 4rem ;
+    grid-column-gap: 15rem;
+    justify-content: center;
+    bottom:0vh;
+    width: auto;
+    height: auto;
+}
+.footer-list {
+    list-style: none;
+    margin: 0 0 0 0;
+    padding: 0;
+}
+.footer-social {
+    list-style: none;
+    padding: 0;
+    display: block;
+    cursor: pointer;
+}
+.footer-acess {
+    text-decoration: none;
+    .link { color: #ffffff; }
+    cursor: pointer;
+    display: inline;
+    padding: 0;
+}
+.footer-acess li {
+    margin-bottom: 5.3px;
+}
+.footer a {
+    color: white;
+}
+li {
+  list-style: none;  
+}
+.footer-acess p {
+    font-size: large;
+    margin-bottom: 5.3px;
+    margin-top: 0;
+    color: white;
+}
+.footer-mail {
+    margin: 0 0 0 0;
+    padding-left: 0;
+    text-align: center;
+    padding-top: 2%;
+}
+.footer-mail li {
+    padding-bottom: 5%;
+}
+.footer-mail p {
+    color: white;
+    font-size: x-large;
+}
+.footer-mail input {
+    text-align: center;
+    justify-content: center;
+    width: auto;
+    height: 4vh;
+    border-radius: 1vh;
+}
+.copy {
+    display: flex;
+    background-color: #1d2b3d;
+    justify-content: center;
+    position: bottom;
+    bottom:0vh;
+    width: auto;
+    margin: 0 0 0 0;
+    text-align: center;
+    padding: 0.6%;
+}
+.copy p {
+    color: white;
+    margin: 0 0 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+.about {
+    display: inline-block;
+}
+img {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.about-img {
+    width: 60vh;
+    height: 40vh;
+}
+.about-image {
+    text-align: center;
+    padding: 5vh;
+}
+.about-text {
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 30px;
+    word-spacing: 5px;
+    text-align: center;
+    padding: 5vh;
+    color: #202020b3;
+}
+* {
+    padding: 0; 
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    display: inline-block;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem;
+}
+.card {
+    width: 300px;
+    height: 420px;
+    position: relative;
+    background-color: #f0f0f0;
+    box-shadow: 3px 3px 3px;
+    border-radius: 5% 5% 5% 5%;
+}
+.product-img {
+    width: 300px;
+    height: 230px;
+    background-image: url("imagens/th.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5% 5% 0% 0%;
+}
+.product-img-2 {
+    width: 300px;
+    height: 230px;
+    background-image: url("imagens/mb.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5% 5% 0% 0%;
+}
+.product-img-3 {
+    width: 300px;
+    height: 230px;
+    background-image: url("imagens/jc.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5% 5% 0% 0%;
+}
+.product-detail {
+    width: 300px;
+    height: 190px;
+    background-color: #21222d;
+    padding: 0.8rem;
+    font-family: "Trebuchet MS", Tahoma, sans-serif;
+    color: #fff;
+    border-radius: 0% 0% 5% 5%;
+}
+.product-detail p {
+    font-size: 0.8rem;
+    color: #5f5f6b;
+    margin-top: 7px;
+}
+.buttons {
+    height: 65px;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10%;
+}
+.price {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.btn {
+    position: relative;
+    border: none;
+    outline: none;
+    background-color: #35353f;
+    color: #fff;
+    height: 40px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-family: "Trebuchet MS", Tahoma, sans-serif;
+    cursor: pointer;
+}
+.cart {
+    width: 160px;
+}
+.favorite {
+    width: 40px;
+    border-radius: 50%;
+}
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid #35353f;
+    height: 45px;
+    transition: 0.3s;
+}
+.cart::before {
+    width: 165px;
+    border-radius: 50px;
+}
+.favorite::before {
+    width: 45px;
+    border-radius: 50%;
+}
+.btn:hover::before {
+    border-color: #fff;
+}
+.more {
+display: flex;
+text-align: center;
+justify-content: center;
+width: 100%;
+padding: 4rem;
+}
+.see-more {
+ font-size: 24px;
+ width: 700px;
+ padding: 24px;
+ border-radius: 20px;
+ font-family: "Trebuchet MS", Tahoma, sans-serif;
+ cursor: pointer;
+ background-color: #35353f;
+    color: #fff;
+}
+.see-more:hover {
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
